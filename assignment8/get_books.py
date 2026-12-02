@@ -7,6 +7,7 @@ from selenium.common.exceptions import NoSuchElementException
 driver = webdriver.Chrome(service=ChromeService(ChromeDriverManager().install()))
 import pandas as pd
 import json as json
+# Task 3: Write a Program to Extract this Data 
 results= []
 driver.get("https://books.toscrape.com/")
 try:
@@ -34,7 +35,7 @@ print(books_dataframe)
 
 
 # Task 4: Write out the Data 
-books_dataframe.to_csv('get.books.csv',index=False)
+books_dataframe.to_csv('get_books.csv',index=False)
 
 with open('get_books.json', 'w', newline='') as json_file:
     json.dump(results,json_file, indent=4)
