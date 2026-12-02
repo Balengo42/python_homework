@@ -34,11 +34,7 @@ print(books_dataframe)
 
 
 # Task 4: Write out the Data 
-import csv as csv 
-
-with open('get_books.csv', 'w', newline='') as file:
-    writer = csv.writer(file)
-    writer.writerow([books_dataframe])
+books_dataframe.to_csv('get.books.csv',index=False)
 
 with open('get_books.json', 'w', newline='') as json_file:
     json.dump(results,json_file, indent=4)
