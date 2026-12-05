@@ -25,6 +25,8 @@ try:
 except NoSuchElementException: 
     print("The See also section was not found.")
 
+print(results)
+
 dataframe1= pd.DataFrame(results)
 dataframe1.to_csv('owasp_top_10.csv', index=False)
 
