@@ -27,6 +27,7 @@ try:
         dict1["Rating"]=stars[-1]
         results.append(dict1)
 
+
 except NoSuchElementException: 
     print("The See also section was not found.")
 
