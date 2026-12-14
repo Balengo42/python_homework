@@ -1,0 +1,4 @@
+The challenges that I faced in this was when using Xpath was, was that the informationt I needed was below to parent divisions
+So I ended up only going up one divison, which I looked up to see if there is any way to move two at a time. Which then made my code work. 
+Also, in task 3 I was getting to learn how to traverse when theres different scenarios such as getting only the text in a divison, or selecting multiple
+item as I had forgot about find_elements and was only using find_element

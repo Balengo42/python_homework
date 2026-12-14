@@ -1,0 +1,7 @@
+
+# Task 5: Ethical Web Scraping
+#For the wikipedia robots all the sections are restricted 
+# There are for certain user agents, disallowed from scraping as they go to fast
+#The site does allow scraping but you have to go slow and not render entire pages 
+# The purpose of robots.txt is to allow the site to not be overloaded, and to not allow users to scrape certain things.
+#Thus they list limitations and speeds that are allowed or not allowed 
